@@ -1,6 +1,6 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
+ * Colors, spacing and fonts used across the app, in light and dark mode.
+ * Components read the current palette with the `useTheme()` hook.
  */
 
 import '@/global.css';
@@ -10,17 +10,27 @@ import { Platform } from 'react-native';
 export const Colors = {
   light: {
     text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
     textSecondary: '#60646C',
+    background: '#F2F2F7',
+    backgroundElement: '#FFFFFF',
+    backgroundSelected: '#E0E1E6',
+    border: '#D9D9DE',
+    tint: '#0A7AFF',
+    onTint: '#FFFFFF',
+    danger: '#E5484D',
+    warning: '#C2410C',
   },
   dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
+    text: '#FFFFFF',
     textSecondary: '#B0B4BA',
+    background: '#000000',
+    backgroundElement: '#1C1C1E',
+    backgroundSelected: '#2E3135',
+    border: '#38383A',
+    tint: '#3B9EFF',
+    onTint: '#FFFFFF',
+    danger: '#FF6369',
+    warning: '#FB923C',
   },
 } as const;
 
@@ -61,5 +71,4 @@ export const Spacing = {
   six: 64,
 } as const;
 
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const Radius = 12;
